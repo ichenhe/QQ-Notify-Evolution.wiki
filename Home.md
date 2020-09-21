@@ -6,7 +6,7 @@
 - [常见问题](https://github.com/liangchenhe55/QQ-Notify-Evolution/wiki/FAQ)
 - [隐私权](https://github.com/liangchenhe55/QQ-Notify-Evolution/wiki/Privacy)
 
-🎉福利：[QQ铃音商城音效提取](https://cloud.189.cn/t/F7JjiiriuiQr)，可用于自定义通知音。
+🎉福利：[QQ铃音商城音效提取]()，可用于自定义通知音。
 
 # 简介
 
@@ -35,4 +35,5 @@ QQ 通知进化旨在优化并替换 Android QQ 的通知，使其更规范、�
 | QQ 标准版 | com.tencent.mobileqq | 完全兼容 测试版本 8.2.9.4456 |
 | TIM       | com.tencent.tim      | 完全兼容 测试版本 3.0.0.2860 |
 | QQ 轻聊版 | com.tencent.qqlite   | 理论兼容 未测试              |
+| QQ HD    | com.tencent.minihd.qq | 基本兼容 未充分测试         |
 
