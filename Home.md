@@ -6,7 +6,7 @@
 - [常见问题](https://github.com/liangchenhe55/QQ-Notify-Evolution/wiki/FAQ)
 - [隐私权](https://github.com/liangchenhe55/QQ-Notify-Evolution/wiki/Privacy)
 
-🎉福利：[QQ铃音商城音效提取]()，可用于自定义通知音。
+🎉福利：[QQ铃音商城音效提取](https://chenhe.lanzoup.com/b0cxyaxha)，可用于自定义通知音。密码：`1i0s`
 
 # 简介
 
